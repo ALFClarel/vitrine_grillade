@@ -241,6 +241,19 @@ h3 {
   font-size: 1.05rem;
 }
 
+.holiday-notice {
+  max-width: 42rem;
+  margin-bottom: 1.5rem;
+  padding: 1rem 1.15rem;
+  border: 1px solid var(--line-dark);
+  border-left: 3px solid var(--amber);
+  border-radius: var(--radius-sm);
+  background: var(--night-soft);
+}
+.holiday-notice p { margin-bottom: 0.6rem; }
+.holiday-notice p:last-child { margin-bottom: 0; }
+.holiday-notice a { color: var(--amber); font-weight: 800; white-space: nowrap; }
+
 .hero-actions, .contact-actions {
   display: grid;
   gap: 0.75rem;
